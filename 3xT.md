@@ -1,3 +1,3 @@
-This is nice.[^1]
+This is nice.[^test]
 
-[^1]: Does this work with footnotes?
+[^test]: Does this work with footnotes?
